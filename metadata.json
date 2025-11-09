@@ -1,0 +1,7 @@
+{
+  "name": "AI City Tour Guide",
+  "description": "An AI-powered city tour guide that creates personalized tours with audio commentary based on your location. Choose your city, duration, mode of transport, and language to explore on your own terms.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
